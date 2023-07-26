@@ -1,0 +1,1 @@
+This project is a proof-of-concept that shows how machine learning can be used to predict missing ingredients in recipes. The project has the potential to revolutionize the way that people order food. The project is open source, and it is available for anyone to use or modify.
